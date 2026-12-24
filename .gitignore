@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+
+# Keep the example template
+!.env.example
+
+# Python / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local databases and runtime state
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs, tests, build output
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Runtime uploads outside the committed sample static assets
+/uploads/
